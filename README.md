@@ -4,7 +4,6 @@ Golang Software Engineer
 
 After doing operations management for many years I had decided to switch for a new challenge (What a decision!). Now doing backend software engineering with focus on Golang. Always learning and making mistakes.
 * 🌍  I'm based in London, United Kingdom 
-* 🖥️  See my portfolio at [MyPortfolio](http://github.com/ali935-hash)
 * ✉️  You can contact me at [ali935@hotmail.co.uk](mailto:ali935@hotmail.co.uk)
 *  🧠  I'm currently learning by challenging myself to things I have not done before. Actively make mistakes, learn and overcome.
 *  👥  I'm looking to collaborate on APIs, Python, Go, JavaScript, PostgreSQL
